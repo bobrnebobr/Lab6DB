@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourcePerFileMappings">
+    <file url="file://$PROJECT_DIR$/README.md" value="29f77c28-73b5-4137-8c37-c48ea6ec77ef" />
+    <file url="file://$PROJECT_DIR$/transaction.sql" value="29f77c28-73b5-4137-8c37-c48ea6ec77ef" />
+    <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/29f77c28-73b5-4137-8c37-c48ea6ec77ef/console.sql" value="29f77c28-73b5-4137-8c37-c48ea6ec77ef" />
+  </component>
+</project>
